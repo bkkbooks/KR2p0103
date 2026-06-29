@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR2p0103/v1
+canonical_location: https://kanripo.org/bkk/KR2p0103/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 甲本特牲釋文
+  identifiers:
+    krp: KR2p0103
+  tags:
+    kr-categories: KR2p
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0103.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR2p0103_001.yaml, hash: 'sha256:d468f63b44ce301010e67fdd67ba96538a843eb1e85a8d8929f12679a487b052'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2p0103_001.markers.yaml, hash: 'sha256:85b09b7046bd086a4804f30498abcd0a61174081be0ecbd22b6df9c0c3ffdeeb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2p0103_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 3361
+  label: 武威漢簡甲本特牲釋文
+  type: section
+  level: 1
+hash: sha256:cad2f4f9f66c86d820cdf53f3ec45ded1e2559b6ec9ee1460a28e674a67c9139
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
