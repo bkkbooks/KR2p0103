@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0103_001.yaml, hash: 'sha256:d468f63b44ce301010e67fdd67ba96538a843eb1e85a8d8929f12679a487b052'}
+  - {seq: 1, filename: KR2p0103_001.yaml, hash: 'sha256:bbf6a0a3aebfd9083b13bd8610ec587501f75763bbd4e445b2f0c8597e9bab82'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0103_001.markers.yaml, hash: 'sha256:85b09b7046bd086a4804f30498abcd0a61174081be0ecbd22b6df9c0c3ffdeeb'}
+  - {seq: 1, role: markers, filename: assets/KR2p0103_001.markers.yaml, hash: 'sha256:1ff6923335cf6bc1109f636db067dc70f459bb5e027bd6bf5b76f0216c810bd2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -30,7 +30,4 @@ table_of_contents:
   label: 武威漢簡甲本特牲釋文
   type: section
   level: 1
-hash: sha256:cad2f4f9f66c86d820cdf53f3ec45ded1e2559b6ec9ee1460a28e674a67c9139
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:34eed9222696eb961e75f76deafeb69ee96054d1abfc41cfb7162b2020f4f052
