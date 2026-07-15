@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2p0103/v1
 canonical_location: https://kanripo.org/bkk/KR2p0103/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 甲本特牲釋文
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0103_001.yaml, hash: 'sha256:bbf6a0a3aebfd9083b13bd8610ec587501f75763bbd4e445b2f0c8597e9bab82'}
+  - {seq: 1, filename: KR2p0103_001.yaml, hash: 'sha256:0e65271948ee35d966e7ae80cb54c0fde6f29dd21ecf3a5839ce5eba6b18a78b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0103_001.markers.yaml, hash: 'sha256:1ff6923335cf6bc1109f636db067dc70f459bb5e027bd6bf5b76f0216c810bd2'}
+  - {seq: 1, role: markers, filename: assets/KR2p0103_001.markers.yaml, hash: 'sha256:e27af3c0a59c2e9060715a2121e039bd9cecad86d1a00effbf018c11cc87b920'}
 table_of_contents:
 - ref:
     seq: 1
@@ -30,4 +30,7 @@ table_of_contents:
   label: 武威漢簡甲本特牲釋文
   type: section
   level: 1
-hash: sha256:34eed9222696eb961e75f76deafeb69ee96054d1abfc41cfb7162b2020f4f052
+hash: sha256:fab401229f89df05abfeb9d6c899f54b549d88932656d6bc776fd35f1a7ac300
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
